@@ -1,0 +1,151 @@
+{
+  "config": {
+    "simulation_id": "sod_strong_train",
+    "description": "Strong shock-tube case (50:1 pressure ratio)",
+    "split": "train",
+    "rho_l": 2.0,
+    "p_l": 5.0,
+    "u_l": 0.0,
+    "rho_r": 0.2,
+    "p_r": 0.1,
+    "u_r": 0.0,
+    "nx": 400,
+    "output_times": [
+      0.04,
+      0.06,
+      0.08,
+      0.1
+    ],
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "x0": 0.5,
+    "gamma": 1.4,
+    "cfl": 0.45,
+    "limiter": "vanleer"
+  },
+  "backend": "pyclaw",
+  "dx": 0.0025,
+  "total_steps": -1,
+  "units": "dimensionless ideal-gas Euler units",
+  "exact_solution": {
+    "p_star": 1.046115787066537,
+    "u_star": 1.8733394572533384,
+    "rho_star_left": 0.6542613221555573,
+    "rho_star_right": 0.7747565235083275,
+    "left_wave": "rarefaction",
+    "right_wave": "shock",
+    "left_speeds": [
+      -1.8708286933869707,
+      0.3771786553170353
+    ],
+    "right_speeds": [
+      2.5252118173331954
+    ],
+    "contact_speed": 1.8733394572533384,
+    "left_shock_pressure_ratio": 1.0,
+    "right_shock_pressure_ratio": 10.46115787066537
+  },
+  "snapshots": [
+    {
+      "file": "timestep_01.npz",
+      "time": 0.04,
+      "l1_error_density": 0.0025568889853203164,
+      "l1_error_pressure": 0.004613811871878713,
+      "l1_error_velocity": 0.006123712927220697,
+      "waves": {
+        "contact_x": 0.5749335782901336,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.6010084726933278,
+            "speed": 2.5252118173331954,
+            "pressure_ratio": 10.46115787066537
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.42516685226452117,
+            "x_tail": 0.5150871462126814
+          }
+        ]
+      }
+    },
+    {
+      "file": "timestep_02.npz",
+      "time": 0.06,
+      "l1_error_density": 0.002231261308321194,
+      "l1_error_pressure": 0.004019207551793205,
+      "l1_error_velocity": 0.0037543710409068064,
+      "waves": {
+        "contact_x": 0.6124003674352003,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.6515127090399917,
+            "speed": 2.5252118173331954,
+            "pressure_ratio": 10.46115787066537
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.3877502783967818,
+            "x_tail": 0.5226307193190222
+          }
+        ]
+      }
+    },
+    {
+      "file": "timestep_03.npz",
+      "time": 0.08,
+      "l1_error_density": 0.002242914127353821,
+      "l1_error_pressure": 0.0039814605418572535,
+      "l1_error_velocity": 0.004156765887892261,
+      "waves": {
+        "contact_x": 0.6498671565802671,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.7020169453866556,
+            "speed": 2.5252118173331954,
+            "pressure_ratio": 10.46115787066537
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.35033370452904233,
+            "x_tail": 0.5301742924253628
+          }
+        ]
+      }
+    },
+    {
+      "file": "timestep_04.npz",
+      "time": 0.1,
+      "l1_error_density": 0.002334029061782432,
+      "l1_error_pressure": 0.004069254591737376,
+      "l1_error_velocity": 0.004683162985546454,
+      "waves": {
+        "contact_x": 0.6873339457253338,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.7525211817333195,
+            "speed": 2.5252118173331954,
+            "pressure_ratio": 10.46115787066537
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.3129171306613029,
+            "x_tail": 0.5377178655317035
+          }
+        ]
+      }
+    }
+  ],
+  "raw_csv": "sod_strong_train_raw.csv"
+}

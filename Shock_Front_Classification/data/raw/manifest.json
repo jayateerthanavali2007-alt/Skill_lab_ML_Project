@@ -1,0 +1,23 @@
+{
+  "sod_1d_cases": 9,
+  "riemann_2d_cases": 6,
+  "sod_1d_ids": [
+    "sod_classic_train",
+    "sod_moderate_train",
+    "sod_strong_train",
+    "sod_reversed_train",
+    "sod_moving_train",
+    "sod_lax_train",
+    "sod_unseen_coarse_test",
+    "sod_unseen_two_shock_test",
+    "sod_unseen_fine_test"
+  ],
+  "riemann_2d_ids": [
+    "riemann2d_cfg3_train",
+    "riemann2d_cfg4_train",
+    "riemann2d_cfg6_train",
+    "riemann2d_cfg12_train",
+    "riemann2d_cfg15_test",
+    "riemann2d_cfg3_rot_test"
+  ]
+}

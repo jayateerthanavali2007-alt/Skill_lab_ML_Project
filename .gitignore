@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+
+# OS files & runtime logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated CSVs exceeding GitHub's 100 MB file limit
+Shock_Front_Classification/data/labelled/riemann2d_labelled.csv
+Shock_Front_Classification/data/processed/riemann2d_features.csv

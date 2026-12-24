@@ -1,0 +1,125 @@
+{
+  "config": {
+    "simulation_id": "sod_moving_train",
+    "description": "Non-zero initial velocity Sod-like Riemann problem",
+    "split": "train",
+    "rho_l": 1.0,
+    "p_l": 2.0,
+    "u_l": 0.5,
+    "rho_r": 0.3,
+    "p_r": 0.2,
+    "u_r": -0.2,
+    "nx": 400,
+    "output_times": [
+      0.06,
+      0.1,
+      0.14
+    ],
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "x0": 0.5,
+    "gamma": 1.4,
+    "cfl": 0.45,
+    "limiter": "vanleer"
+  },
+  "backend": "pyclaw",
+  "dx": 0.0025,
+  "total_steps": -1,
+  "units": "dimensionless ideal-gas Euler units",
+  "exact_solution": {
+    "p_star": 1.0876323011087248,
+    "u_star": 1.1972872564892554,
+    "rho_star_left": 0.6471980726163853,
+    "rho_star_right": 0.8820203058934721,
+    "left_wave": "rarefaction",
+    "right_wave": "shock",
+    "left_speeds": [
+      -1.1733200530681511,
+      -0.3365753452810447
+    ],
+    "right_speeds": [
+      1.9175132910487795
+    ],
+    "contact_speed": 1.1972872564892554,
+    "left_shock_pressure_ratio": 1.0,
+    "right_shock_pressure_ratio": 5.438161505543624
+  },
+  "snapshots": [
+    {
+      "file": "timestep_01.npz",
+      "time": 0.06,
+      "l1_error_density": 0.0018868358763080464,
+      "l1_error_pressure": 0.001962227359574699,
+      "l1_error_velocity": 0.0028365492210369763,
+      "waves": {
+        "contact_x": 0.5718372353893553,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.6150507974629268,
+            "speed": 1.9175132910487795,
+            "pressure_ratio": 5.438161505543624
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.4296007968159109,
+            "x_tail": 0.4798054792831373
+          }
+        ]
+      }
+    },
+    {
+      "file": "timestep_02.npz",
+      "time": 0.1,
+      "l1_error_density": 0.0019744236714248744,
+      "l1_error_pressure": 0.0018938687573421603,
+      "l1_error_velocity": 0.0023384410921782036,
+      "waves": {
+        "contact_x": 0.6197287256489256,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.691751329104878,
+            "speed": 1.9175132910487795,
+            "pressure_ratio": 5.438161505543624
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.3826679946931849,
+            "x_tail": 0.4663424654718955
+          }
+        ]
+      }
+    },
+    {
+      "file": "timestep_03.npz",
+      "time": 0.14,
+      "l1_error_density": 0.002367841100335331,
+      "l1_error_pressure": 0.0022950482277801962,
+      "l1_error_velocity": 0.0036451215237236906,
+      "waves": {
+        "contact_x": 0.6676202159084957,
+        "shocks": [
+          {
+            "side": "right",
+            "x": 0.7684518607468291,
+            "speed": 1.9175132910487795,
+            "pressure_ratio": 5.438161505543624
+          }
+        ],
+        "rarefactions": [
+          {
+            "side": "left",
+            "x_head": 0.3357351925704588,
+            "x_tail": 0.45287945166065374
+          }
+        ]
+      }
+    }
+  ],
+  "raw_csv": "sod_moving_train_raw.csv"
+}

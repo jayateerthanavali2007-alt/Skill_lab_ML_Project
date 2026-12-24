@@ -1,0 +1,102 @@
+{
+  "config": {
+    "simulation_id": "riemann2d_cfg3_train",
+    "description": "Lax-Liu Config 3: 4 interacting shocks with Mach stems and roll-up slip lines",
+    "split": "train",
+    "q1_ne": {
+      "rho": 1.5,
+      "p": 1.5,
+      "u": 0.0,
+      "v": 0.0
+    },
+    "q2_nw": {
+      "rho": 0.5323,
+      "p": 0.3,
+      "u": 1.206,
+      "v": 0.0
+    },
+    "q3_sw": {
+      "rho": 0.138,
+      "p": 0.029,
+      "u": 1.206,
+      "v": 1.206
+    },
+    "q4_se": {
+      "rho": 0.5323,
+      "p": 0.3,
+      "u": 0.0,
+      "v": 1.206
+    },
+    "nx": 128,
+    "ny": 128,
+    "ref_scale": 2,
+    "output_times": [
+      0.12,
+      0.2,
+      0.26
+    ],
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "y_min": 0.0,
+    "y_max": 1.0,
+    "x0": 0.5,
+    "y0": 0.5,
+    "gamma": 1.4,
+    "cfl": 0.42,
+    "limiter": "vanleer"
+  },
+  "backend": "pyclaw",
+  "standard_grid": {
+    "nx": 128,
+    "ny": 128,
+    "dx": 0.0078125,
+    "dy": 0.0078125,
+    "steps": -1,
+    "seconds": 0.4713305999998738
+  },
+  "reference_grid": {
+    "nx": 256,
+    "ny": 256,
+    "dx": 0.00390625,
+    "dy": 0.00390625,
+    "steps": -1,
+    "seconds": 4.04081670000005
+  },
+  "units": "dimensionless ideal-gas Euler units",
+  "snapshots": [
+    {
+      "time": 0.12,
+      "standard_file": "standard/timestep_01.npz",
+      "reference_file": "reference/timestep_01.npz",
+      "coarse_vs_ref_l1_density": 0.0031172405450293887,
+      "coarse_vs_ref_l1_pressure": 0.0030613246924328617,
+      "pressure_min": 0.02900000000000001,
+      "pressure_max": 1.5001293243584874,
+      "density_min": 0.138,
+      "density_max": 1.5001420576987952
+    },
+    {
+      "time": 0.2,
+      "standard_file": "standard/timestep_02.npz",
+      "reference_file": "reference/timestep_02.npz",
+      "coarse_vs_ref_l1_density": 0.003872202084759189,
+      "coarse_vs_ref_l1_pressure": 0.003932714519747242,
+      "pressure_min": 0.02900000000000001,
+      "pressure_max": 1.568100860045003,
+      "density_min": 0.138,
+      "density_max": 1.5869956355682189
+    },
+    {
+      "time": 0.26,
+      "standard_file": "standard/timestep_03.npz",
+      "reference_file": "reference/timestep_03.npz",
+      "coarse_vs_ref_l1_density": 0.00509624929395409,
+      "coarse_vs_ref_l1_pressure": 0.005262404996060172,
+      "pressure_min": 0.02900000000000001,
+      "pressure_max": 1.616743961061808,
+      "density_min": 0.138,
+      "density_max": 1.6576030175009848
+    }
+  ],
+  "raw_csv": "riemann2d_cfg3_train_raw.csv"
+}

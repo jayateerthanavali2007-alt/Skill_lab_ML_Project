@@ -1,0 +1,90 @@
+{
+  "config": {
+    "simulation_id": "riemann2d_cfg4_train",
+    "description": "Lax-Liu Config 4: 4 strong oblique shocks",
+    "split": "train",
+    "q1_ne": {
+      "rho": 1.1,
+      "p": 1.1,
+      "u": 0.0,
+      "v": 0.0
+    },
+    "q2_nw": {
+      "rho": 0.5065,
+      "p": 0.35,
+      "u": 0.8939,
+      "v": 0.0
+    },
+    "q3_sw": {
+      "rho": 1.1,
+      "p": 1.1,
+      "u": 0.8939,
+      "v": 0.8939
+    },
+    "q4_se": {
+      "rho": 0.5065,
+      "p": 0.35,
+      "u": 0.0,
+      "v": 0.8939
+    },
+    "nx": 128,
+    "ny": 128,
+    "ref_scale": 2,
+    "output_times": [
+      0.12,
+      0.2
+    ],
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "y_min": 0.0,
+    "y_max": 1.0,
+    "x0": 0.5,
+    "y0": 0.5,
+    "gamma": 1.4,
+    "cfl": 0.42,
+    "limiter": "vanleer"
+  },
+  "backend": "pyclaw",
+  "standard_grid": {
+    "nx": 128,
+    "ny": 128,
+    "dx": 0.0078125,
+    "dy": 0.0078125,
+    "steps": -1,
+    "seconds": 0.3702140000000327
+  },
+  "reference_grid": {
+    "nx": 256,
+    "ny": 256,
+    "dx": 0.00390625,
+    "dy": 0.00390625,
+    "steps": -1,
+    "seconds": 3.6758412999997745
+  },
+  "units": "dimensionless ideal-gas Euler units",
+  "snapshots": [
+    {
+      "time": 0.12,
+      "standard_file": "standard/timestep_01.npz",
+      "reference_file": "reference/timestep_01.npz",
+      "coarse_vs_ref_l1_density": 0.002798442733888651,
+      "coarse_vs_ref_l1_pressure": 0.003303581521512558,
+      "pressure_min": 0.35000000000000003,
+      "pressure_max": 2.5854324425825514,
+      "density_min": 0.5065,
+      "density_max": 1.9465837314256529
+    },
+    {
+      "time": 0.2,
+      "standard_file": "standard/timestep_02.npz",
+      "reference_file": "reference/timestep_02.npz",
+      "coarse_vs_ref_l1_density": 0.003519559924803125,
+      "coarse_vs_ref_l1_pressure": 0.004248441004035422,
+      "pressure_min": 0.35000000000000003,
+      "pressure_max": 2.6641333952056807,
+      "density_min": 0.5065,
+      "density_max": 1.9535225290698015
+    }
+  ],
+  "raw_csv": "riemann2d_cfg4_train_raw.csv"
+}

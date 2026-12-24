@@ -1,0 +1,124 @@
+{
+  "config": {
+    "simulation_id": "sod_unseen_two_shock_test",
+    "description": "Unseen colliding-flow Riemann problem generating TWO shocks and a contact",
+    "split": "test",
+    "rho_l": 1.0,
+    "p_l": 1.0,
+    "u_l": 1.2,
+    "rho_r": 0.8,
+    "p_r": 0.6,
+    "u_r": -1.0,
+    "nx": 400,
+    "output_times": [
+      0.06,
+      0.1,
+      0.14
+    ],
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "x0": 0.5,
+    "gamma": 1.4,
+    "cfl": 0.45,
+    "limiter": "vanleer"
+  },
+  "backend": "pyclaw",
+  "dx": 0.0025,
+  "total_steps": -1,
+  "units": "dimensionless ideal-gas Euler units",
+  "exact_solution": {
+    "p_star": 2.7033579032605464,
+    "u_star": 0.2821483784107554,
+    "rho_star_left": 1.97856363152802,
+    "rho_star_right": 2.134753910878226,
+    "left_wave": "shock",
+    "right_wave": "shock",
+    "left_speeds": [
+      -0.6558096572419962
+    ],
+    "right_speeds": [
+      1.0506186517465457
+    ],
+    "contact_speed": 0.2821483784107554,
+    "left_shock_pressure_ratio": 2.7033579032605464,
+    "right_shock_pressure_ratio": 4.505596505434244
+  },
+  "snapshots": [
+    {
+      "file": "timestep_01.npz",
+      "time": 0.06,
+      "l1_error_density": 0.00313962231759809,
+      "l1_error_pressure": 0.00446681609306179,
+      "l1_error_velocity": 0.0029066611922567054,
+      "waves": {
+        "contact_x": 0.5169289027046453,
+        "shocks": [
+          {
+            "side": "left",
+            "x": 0.46065142056548025,
+            "speed": -0.6558096572419962,
+            "pressure_ratio": 2.7033579032605464
+          },
+          {
+            "side": "right",
+            "x": 0.5630371191047927,
+            "speed": 1.0506186517465457,
+            "pressure_ratio": 4.505596505434244
+          }
+        ],
+        "rarefactions": []
+      }
+    },
+    {
+      "file": "timestep_02.npz",
+      "time": 0.1,
+      "l1_error_density": 0.003154682480106171,
+      "l1_error_pressure": 0.004200697910109371,
+      "l1_error_velocity": 0.002888590092060362,
+      "waves": {
+        "contact_x": 0.5282148378410756,
+        "shocks": [
+          {
+            "side": "left",
+            "x": 0.43441903427580036,
+            "speed": -0.6558096572419962,
+            "pressure_ratio": 2.7033579032605464
+          },
+          {
+            "side": "right",
+            "x": 0.6050618651746545,
+            "speed": 1.0506186517465457,
+            "pressure_ratio": 4.505596505434244
+          }
+        ],
+        "rarefactions": []
+      }
+    },
+    {
+      "file": "timestep_03.npz",
+      "time": 0.14,
+      "l1_error_density": 0.0029276981989364683,
+      "l1_error_pressure": 0.004027169440320097,
+      "l1_error_velocity": 0.0022934591026319393,
+      "waves": {
+        "contact_x": 0.5395007729775058,
+        "shocks": [
+          {
+            "side": "left",
+            "x": 0.40818664798612053,
+            "speed": -0.6558096572419962,
+            "pressure_ratio": 2.7033579032605464
+          },
+          {
+            "side": "right",
+            "x": 0.6470866112445164,
+            "speed": 1.0506186517465457,
+            "pressure_ratio": 4.505596505434244
+          }
+        ],
+        "rarefactions": []
+      }
+    }
+  ],
+  "raw_csv": "sod_unseen_two_shock_test_raw.csv"
+}

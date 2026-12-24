@@ -1,0 +1,641 @@
+{
+  "dimension": "2d",
+  "total_rows": 200224,
+  "shock_rows": 5243,
+  "non_shock_rows": 194981,
+  "train_rows": 147456,
+  "test_rows": 52768,
+  "wave_region_counts": {
+    "smooth": 189433,
+    "shock": 5243,
+    "contact_or_shear": 5006,
+    "expansion": 542
+  },
+  "labelling_method": "2x high-resolution reference simulation + physical criteria (normalized_compression >= 0.035, pressure_ratio_max >= 1.08, grad_p_dot_grad_rho_cos >= 0.45, ducros_sensor >= 0.35), exact block-projected to standard grid",
+  "cases": [
+    {
+      "simulation_id": "riemann2d_cfg3_train",
+      "split": "train",
+      "grid": "128x128",
+      "ref_grid": "256x256",
+      "num_snapshots": 3,
+      "total_cells": 49152,
+      "shock_cells": 1693,
+      "non_shock_cells": 47459,
+      "shock_fraction": 0.034444173177083336,
+      "boundary_validation": [
+        {
+          "tp": 294,
+          "fp": 0,
+          "fn": 210,
+          "tn": 21000,
+          "precision": 1.0,
+          "recall": 0.5833333333333334,
+          "f1": 0.7368421052631579,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "shock/rarefaction",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "shock/rarefaction",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 336,
+          "fp": 0,
+          "fn": 168,
+          "tn": 21000,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "shock/rarefaction",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "shock/rarefaction",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.2
+        },
+        {
+          "tp": 252,
+          "fp": 0,
+          "fn": 252,
+          "tn": 21000,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "shock/rarefaction",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "shock/rarefaction",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 63,
+              "fp": 0,
+              "fn": 63
+            }
+          ],
+          "time": 0.26
+        }
+      ]
+    },
+    {
+      "simulation_id": "riemann2d_cfg4_train",
+      "split": "train",
+      "grid": "128x128",
+      "ref_grid": "256x256",
+      "num_snapshots": 2,
+      "total_cells": 32768,
+      "shock_cells": 1552,
+      "non_shock_cells": 31216,
+      "shock_fraction": 0.04736328125,
+      "boundary_validation": [
+        {
+          "tp": 336,
+          "fp": 0,
+          "fn": 168,
+          "tn": 21000,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 336,
+          "fp": 0,
+          "fn": 168,
+          "tn": 21000,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.2
+        }
+      ]
+    },
+    {
+      "simulation_id": "riemann2d_cfg6_train",
+      "split": "train",
+      "grid": "128x128",
+      "ref_grid": "256x256",
+      "num_snapshots": 2,
+      "total_cells": 32768,
+      "shock_cells": 51,
+      "non_shock_cells": 32717,
+      "shock_fraction": 0.001556396484375,
+      "boundary_validation": [
+        {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 21504,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 21504,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          ],
+          "time": 0.2
+        }
+      ]
+    },
+    {
+      "simulation_id": "riemann2d_cfg12_train",
+      "split": "train",
+      "grid": "128x128",
+      "ref_grid": "256x256",
+      "num_snapshots": 2,
+      "total_cells": 32768,
+      "shock_cells": 681,
+      "non_shock_cells": 32087,
+      "shock_fraction": 0.020782470703125,
+      "boundary_validation": [
+        {
+          "tp": 168,
+          "fp": 0,
+          "fn": 84,
+          "tn": 21252,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 168,
+          "fp": 0,
+          "fn": 84,
+          "tn": 21252,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.2
+        }
+      ]
+    },
+    {
+      "simulation_id": "riemann2d_cfg15_test",
+      "split": "test",
+      "grid": "128x128",
+      "ref_grid": "256x256",
+      "num_snapshots": 2,
+      "total_cells": 32768,
+      "shock_cells": 305,
+      "non_shock_cells": 32463,
+      "shock_fraction": 0.009307861328125,
+      "boundary_validation": [
+        {
+          "tp": 84,
+          "fp": 0,
+          "fn": 42,
+          "tn": 21378,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 84,
+          "fp": 0,
+          "fn": 42,
+          "tn": 21378,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 504,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/rarefaction",
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "shock/shock",
+              "tp": 84,
+              "fp": 0,
+              "fn": 42
+            }
+          ],
+          "time": 0.2
+        }
+      ]
+    },
+    {
+      "simulation_id": "riemann2d_cfg3_rot_test",
+      "split": "test",
+      "grid": "100x100",
+      "ref_grid": "200x200",
+      "num_snapshots": 2,
+      "total_cells": 20000,
+      "shock_cells": 961,
+      "non_shock_cells": 19039,
+      "shock_fraction": 0.04805,
+      "boundary_validation": [
+        {
+          "tp": 256,
+          "fp": 0,
+          "fn": 128,
+          "tn": 12416,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 384,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            }
+          ],
+          "time": 0.12
+        },
+        {
+          "tp": 256,
+          "fp": 0,
+          "fn": 128,
+          "tn": 12416,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "contact_false_positive_rate": 0.0,
+          "contact_cells_checked": 384,
+          "strips": [
+            {
+              "strip": "north_Q2_Q1",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "south_Q3_Q4",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "west_Q3_Q2",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            },
+            {
+              "strip": "east_Q4_Q1",
+              "waves": "rarefaction/shock",
+              "tp": 64,
+              "fp": 0,
+              "fn": 32
+            }
+          ],
+          "time": 0.2
+        }
+      ]
+    }
+  ]
+}

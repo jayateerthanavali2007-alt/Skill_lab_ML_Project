@@ -1,0 +1,125 @@
+{
+  "dimension": "1d",
+  "total_rows": 13100,
+  "shock_rows": 175,
+  "non_shock_rows": 12925,
+  "train_rows": 9200,
+  "test_rows": 3900,
+  "wave_region_counts": {
+    "smooth": 11190,
+    "rarefaction": 1575,
+    "shock": 175,
+    "contact": 160
+  },
+  "labelling_method": "Exact analytical 1D Riemann solver (Toro Ch. 4), +/-2.5 dx around exact shock with p_star/p_side >= 1.05",
+  "cases": [
+    {
+      "simulation_id": "sod_classic_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 4,
+      "total_cells": 1600,
+      "shock_cells": 20,
+      "non_shock_cells": 1580,
+      "shock_fraction": 0.0125,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_moderate_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 4,
+      "total_cells": 1600,
+      "shock_cells": 20,
+      "non_shock_cells": 1580,
+      "shock_fraction": 0.0125,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_strong_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 4,
+      "total_cells": 1600,
+      "shock_cells": 20,
+      "non_shock_cells": 1580,
+      "shock_fraction": 0.0125,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_reversed_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 4,
+      "total_cells": 1600,
+      "shock_cells": 20,
+      "non_shock_cells": 1580,
+      "shock_fraction": 0.0125,
+      "left_wave": "shock",
+      "right_wave": "rarefaction"
+    },
+    {
+      "simulation_id": "sod_moving_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 3,
+      "total_cells": 1200,
+      "shock_cells": 15,
+      "non_shock_cells": 1185,
+      "shock_fraction": 0.0125,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_lax_train",
+      "split": "train",
+      "nx": 400,
+      "num_snapshots": 4,
+      "total_cells": 1600,
+      "shock_cells": 20,
+      "non_shock_cells": 1580,
+      "shock_fraction": 0.0125,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_unseen_coarse_test",
+      "split": "test",
+      "nx": 300,
+      "num_snapshots": 3,
+      "total_cells": 900,
+      "shock_cells": 15,
+      "non_shock_cells": 885,
+      "shock_fraction": 0.016666666666666666,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_unseen_two_shock_test",
+      "split": "test",
+      "nx": 400,
+      "num_snapshots": 3,
+      "total_cells": 1200,
+      "shock_cells": 30,
+      "non_shock_cells": 1170,
+      "shock_fraction": 0.025,
+      "left_wave": "shock",
+      "right_wave": "shock"
+    },
+    {
+      "simulation_id": "sod_unseen_fine_test",
+      "split": "test",
+      "nx": 600,
+      "num_snapshots": 3,
+      "total_cells": 1800,
+      "shock_cells": 15,
+      "non_shock_cells": 1785,
+      "shock_fraction": 0.008333333333333333,
+      "left_wave": "rarefaction",
+      "right_wave": "shock"
+    }
+  ]
+}
