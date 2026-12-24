@@ -12,9 +12,9 @@ The full project lives inside [`Shock_Front_Classification/`](Shock_Front_Classi
 |---|---|---|
 | Hruthik | 1D Sod Shock Tube & 2D Riemann simulations (PyClaw) | Completed |
 | Jayateertha | Data validation, feature extraction, reference-based shock labelling & front images | Completed |
-| Jayashree | ML classifiers (`models/`: Decision Tree, LDA, Naive Bayes, Random Forest) | Pending |
-| Ini | Evaluation metrics (`evaluation/`: Precision, Recall, F1, Confusion Matrix) | Pending |
-| Jahnavi | Streamlit dashboard (`dashboard/`) | Pending |
+| Jayashree | ML classifiers (`models/`: Decision Tree, LDA, Naive Bayes, Random Forest)
+| Ini | Evaluation metrics (`evaluation/`: Precision, Recall, F1, Confusion Matrix) 
+| Jahnavi | Streamlit dashboard (`dashboard/`) 
 
 ## What's Inside `Shock_Front_Classification/`
 
